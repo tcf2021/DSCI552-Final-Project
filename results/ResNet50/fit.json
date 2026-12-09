@@ -1,0 +1,17 @@
+{
+  "model": "ResNet50",
+  "epochs": 50,
+  "selected_epoch": 27,
+  "validation_misses": 201,
+  "feature_dimension": 2048,
+  "trainable_parameters": 14343,
+  "feature_cache": {
+    "pixels": "9acac2d508e5fbeb4ef0528d4324dbcf11634e3dbe29d821d8eceef1e76483ec",
+    "model": "ResNet50",
+    "weights": "imagenet",
+    "keras": "3.16.0",
+    "tensorflow": "2.20.0",
+    "policy": "mixed_bfloat16",
+    "dimension": 2048
+  }
+}
