@@ -1,0 +1,15 @@
+# Python 3.12. TensorFlow includes Keras' default backend.
+tensorflow==2.20.0
+keras==3.16.0
+numpy>=1.26,<2.3
+pandas>=2.2,<3
+scikit-learn>=1.5,<1.9
+matplotlib>=3.8,<3.11
+Pillow>=10.3,<14
+jupyterlab>=4,<5
+ipykernel>=6,<8
+# Used for the two larger Keras extractors on x86 CPU; GPU runs use TensorFlow.
+openvino==2026.5.1; platform_machine == "x86_64" or platform_machine == "AMD64"
+reportlab>=4,<5
+Jinja2>=3.1,<4
+filelock>=3.12,<4

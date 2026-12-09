@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.ipynb text eol=lf
+*.zip binary
+*.keras binary
+*.pdf binary
+*.gz binary
+*.png binary
