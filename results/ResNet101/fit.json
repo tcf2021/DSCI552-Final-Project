@@ -1,0 +1,19 @@
+{
+  "model": "ResNet101",
+  "epochs": 50,
+  "selected_epoch": 16,
+  "validation_misses": 197,
+  "feature_dimension": 2048,
+  "trainable_parameters": 14343,
+  "feature_cache": {
+    "pixels": "9acac2d508e5fbeb4ef0528d4324dbcf11634e3dbe29d821d8eceef1e76483ec",
+    "model": "ResNet101",
+    "weights": "imagenet",
+    "keras": "3.16.0",
+    "tensorflow": "2.20.0",
+    "policy": "mixed_bfloat16",
+    "dimension": 2048,
+    "engine": "OpenVINO CPU",
+    "openvino": "2026.5.1-23908-ab249a03430-releases/2026/5.1"
+  }
+}
