@@ -1,0 +1,31 @@
+{
+  "validation_choice": "ResNet101",
+  "test_f1_order": [
+    "ResNet101",
+    "ResNet50",
+    "EfficientNetB0",
+    "VGG16"
+  ],
+  "top_f1": 0.9339684397157252,
+  "runner_f1": 0.93300561638368,
+  "top_minus_runner": 0.0009628233320452262,
+  "top_minus_runner_ci": [
+    -0.009012326108598444,
+    0.011426105553929417
+  ],
+  "top_separated_in_f1": false,
+  "test_metric_leaders": {
+    "precision": "ResNet101",
+    "recall": "ResNet101",
+    "f1": "ResNet101",
+    "auc_ovr": "ResNet50"
+  },
+  "test_count": 3400,
+  "frequent_confusion": {
+    "actual": "glacier",
+    "predicted": "mountain",
+    "n": 60,
+    "class_n": 553
+  },
+  "bootstrap_repetitions": 5000
+}
